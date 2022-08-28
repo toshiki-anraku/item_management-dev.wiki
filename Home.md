@@ -10,7 +10,7 @@
 ### DB
 - RDB ... MySQL or PostgreSQL
 - NoSQL ... MongoDB
-- RDBかNoSQLのどちらを利用するか検討
+    - RDBかNoSQLのどちらを利用するか検討
 
 ### サーバー
 - AWS
