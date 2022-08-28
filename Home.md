@@ -1,16 +1,15 @@
 # 開発環境概要
 ### フロントエンド
 - TypeScript, Next.js, 
-    - デザイン(CSS)をどうするか検討
-    - MUIを利用するか
+    - デザイン...MUI
 
 ### バックエンド
 - TypeScript, NestJS, 
+    - フロントエンドとの連携をどうするか
+        - RestFullAPI, GraphQL
 
 ### DB
-- RDB ... MySQL or PostgreSQL
-- NoSQL ... MongoDB
-    - RDBかNoSQLのどちらを利用するか検討
+- MySQL
 
 ### サーバー
 - AWS
