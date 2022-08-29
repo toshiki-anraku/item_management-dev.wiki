@@ -2,11 +2,11 @@
 ### フロントエンド
 - TypeScript, Next.js, 
     - デザイン...MUI
+    - 状態管理...Recoil, Redux, React Query, useContext
 
 ### バックエンド
 - TypeScript, NestJS, 
-    - フロントエンドとの連携をどうするか
-        - RestFullAPI, GraphQL
+    - GraphQL
 
 ### DB
 - MySQL
@@ -17,9 +17,9 @@
 
 
 # 利用ツール
-- Figma    (画面設計)
-- Spotlight(API設計)
-- a5m2     (DB設計)
+- Figma  (画面設計)
+- GraphQL(API設計)
+- a5m2   (DB設計)
 
 # ガイドライン
 
