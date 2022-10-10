@@ -2,6 +2,7 @@
 ### フロントエンド
 - TypeScript, Next.js, 
     - デザイン...[MUI](https://mui.com/material-ui/getting-started/installation/)
+    - コンポーネント管理...[storybook](https://storybook.js.org/)
     - 状態管理...[Redux Toolkit](https://redux.js.org/introduction/installation)
     - GraphQL
         - クライアント...[ApolloClient](https://www.apollographql.com/docs/react/get-started/)
